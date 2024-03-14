@@ -7,7 +7,7 @@ Here you can learn how to download set up mod in your own settings!
 ## Getting started
 After installing mod you need to join world in which will be your minigame.
 ### Configs
-After that in world folder will be generated ```randomitemsmod``` folder in which you can found all configs.
+After that, in the world folder will be generated a ```randomitemsmod``` folder, in which you can find all the configurations.
 >**_NOTE:_** Each world has its own configs!
 
 There will be 3 different files:
@@ -16,8 +16,8 @@ There will be 3 different files:
 3. ```world_spawns.json```
 
 You need to change only ```main_config.json```.
-How to change it and what is anything means you can find [here](). 
+How to change it and what anything means can be found [here](). 
 ### Commands
-There are 
-
+There are 10 commands to manage the game.\
+What they does and useful information about them continues [here](). 
 
