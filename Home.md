@@ -6,7 +6,7 @@ Here you can learn how to download set up mod in your own settings!
 
 ## Getting started
 After installing mod you need to join world in which will be your minigame.\ After that in world folder will be generated ```randomitemsmod``` folder in which you can found all configs.
->**_NOTE:_** Each world has its own configs!\
+>**_NOTE:_** Each world has its own configs!
 There will be 3 different files:
 1. main_config.json
 2. 
