@@ -14,11 +14,11 @@ After that, in the world folder will be generated a ```randomitemsmod``` folder,
 >**_NOTE:_** Each world has its own configs!
 
 There will be 3 different files:
-1. ```main_config.json```
+1. ```main_cfg.json```
 2. ```banned_items.json```
 3. ```world_spawns.json```
 
-You need to change only ```main_config.json```.
+You need to change only ```main_cfg.json```.
 How to change it and what anything means can be found [here](https://github.com/JustATRIK/randomitemsmod/wiki/Commands). 
 ### Commands
 There are 10 commands to manage the game.\
