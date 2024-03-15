@@ -19,8 +19,8 @@ There will be 3 different files:
 3. ```world_spawns.json```
 
 You need to change only ```main_cfg.json```.
-How to change it and what anything means can be found [here](https://github.com/JustATRIK/randomitemsmod/wiki/Commands). 
+How to change it and what anything means can be found [here](https://github.com/JustATRIK/randomitemsmod/wiki/Configs). 
 ### Commands
 There are 10 commands to manage the game.\
-What they does and useful information about them continues [here](https://github.com/JustATRIK/randomitemsmod/wiki/Configs). 
+What they does and useful information about them continues [here](https://github.com/JustATRIK/randomitemsmod/wiki/Commands). 
 
