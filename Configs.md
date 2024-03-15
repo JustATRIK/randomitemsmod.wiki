@@ -1,4 +1,4 @@
-#Configs
+# Configs
 As I already said you need to change only ```main_cfg.json```.\
 In which you can found these fields:
 * ```enable_border <boolean>``` enables and disables vanilla border after game start. 
